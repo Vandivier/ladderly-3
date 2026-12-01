@@ -3,7 +3,7 @@ title: '40. Ladderly Against Cancer'
 author: John Vandivier
 ---
 
-Ladderly.io exists to help people grow. This month, that mission became personal for our community. This article introduces Noelle, explains four ways you can help her and her family, and introduces MetaGrow TCG, a new free-to-play card game whose 2026 revenue will go entirely to Noelle's fundraiser.
+This article introduces an aggressive brain cancer patient named Noelle, explains four ways you can help her and her family, and introduces MetaGrow TCG, a new free-to-play card game whose 2026 revenue will go entirely to Noelle's fundraiser.
 
 ## Meet Noelle
 

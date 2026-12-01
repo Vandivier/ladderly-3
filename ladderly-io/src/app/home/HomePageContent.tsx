@@ -54,15 +54,15 @@ const HomePageContent = ({ session }: { session: LadderlyServerSession | null })
   <LadderlyPageWrapper>
     <div
       id="chatbot-subheading"
-      className="bg-pink-300 text-center text-ladderly-dark-purple-2 dark:bg-ladderly-light-purple-3"
+      className="bg-lime-400 text-center font-bold text-black dark:bg-lime-400 dark:text-black"
     >
       <h2>
-        New: Ladderly Copilot AI Tool!{' '}
+        New: Ladderly is Fighting Cancer!{' '}
         <Link
           className="mx-2 font-bold underline"
-          href="/blog/2025-02-07-ladderly-chat-ai"
+          href="/blog/2026-11-29-ladderly-against-cancer"
         >
-          Read the announcement
+          Learn More
         </Link>
       </h2>
     </div>
