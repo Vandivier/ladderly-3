@@ -1,15 +1,15 @@
-// Vanity URLs that forward to external destinations.
+// Vanity URLs that forward to internal pages or external destinations.
 // Kept as plain JS so next.config.js can import it directly.
 
-export const NOELLE_GOFUNDME_URL =
-  'https://www.gofundme.com/f/strength-for-noelle-and-the-baumann-family'
+export const LADDERLY_AGAINST_CANCER_PATH =
+  '/blog/2026-11-29-ladderly-against-cancer'
 
 /** @type {Record<string, string>} */
 export const VANITY_URLS = {
-  '/noelle': NOELLE_GOFUNDME_URL,
-  '/noel': NOELLE_GOFUNDME_URL,
-  '/fcancer': NOELLE_GOFUNDME_URL,
-  '/f-cancer': NOELLE_GOFUNDME_URL,
+  '/noelle': LADDERLY_AGAINST_CANCER_PATH,
+  '/noel': LADDERLY_AGAINST_CANCER_PATH,
+  '/fcancer': LADDERLY_AGAINST_CANCER_PATH,
+  '/f-cancer': LADDERLY_AGAINST_CANCER_PATH,
 }
 
 /**
