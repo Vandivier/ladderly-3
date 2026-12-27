@@ -10,3 +10,13 @@ export const getPostmarkClient = () => {
 
   return new ServerClient(process.env.POSTMARK_API_KEY)
 }
+
+/**
+ * Returns the send from email address used by Postmark emails.
+ * Uses POSTMARK_FROM_EMAIL environment variable if set.
+ * Defaults to 'support@ladderly.io'
+ *
+ * @returns The configured sender email address for the app.
+ */
+export const getPostmarkFrom = () =>
+  process.env.POSTMARK_FROM_EMAIL || 'support@ladderly.io'

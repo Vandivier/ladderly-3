@@ -1,5 +1,5 @@
 import type { ReminderFrequency } from '@prisma/client'
-import { getPostmarkClient } from '~/server/mailers/utils'
+import { getPostmarkClient, getPostmarkFrom } from '~/server/mailers/utils'
 
 export async function sendJournalReminderEmail({
   to,
@@ -33,7 +33,7 @@ https://www.ladderly.io/
   `
   try {
     await postmarkClient.sendEmail({
-      From: 'support@ladderly.io',
+      From: getPostmarkFrom, // defaults to 'support@ladderly.io'
       To: to,
       Subject: subject,
       TextBody: textBody,

@@ -1,4 +1,4 @@
-import { getPostmarkClient } from '~/server/mailers/utils'
+import { getPostmarkClient, getPostmarkFrom } from '~/server/mailers/utils'
 
 type VerifyEmailMailer = {
   to: string
@@ -20,7 +20,7 @@ export async function sendVerificationEmail({ to, token }: VerifyEmailMailer) {
   `
 
   const msg = {
-    From: 'support@ladderly.io',
+    From: getPostmarkFrom(), // default is 'support@ladderly.io'
     To: to,
     Subject: 'Verify Your Email Address',
     HtmlBody: html,
