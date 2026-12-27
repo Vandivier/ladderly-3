@@ -1,4 +1,4 @@
-import { getPostmarkClient } from '~/server/mailers/utils'
+import { getPostmarkClient, getPostmarkFrom } from '~/server/mailers/utils'
 
 type ResetPasswordMailer = {
   to: string
@@ -21,7 +21,7 @@ export async function sendForgotPasswordEmail({
   `
 
   const msg = {
-    From: 'support@ladderly.io',
+    From: getPostmarkFrom(), // defaults to 'support@ladderly.io'
     To: to,
     Subject: 'Your Password Reset Instructions',
     HtmlBody: html,
